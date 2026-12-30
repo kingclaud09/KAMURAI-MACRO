@@ -1,0 +1,3 @@
+event,date,actual
+# Type new numbers under the last line, one per line. Lines starting with # are ignored.
+# Example (remove the # to use): ism_mfg,2027-01-01,50.0
