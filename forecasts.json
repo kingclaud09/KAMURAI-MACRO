@@ -1,1 +1,50 @@
-{}
+{
+ "2026-12-29|S&P/CS Composite-20 HPI y/y": {
+  "when": "2026-12-29T09:00:00-05:00",
+  "title": "S&P/CS Composite-20 HPI y/y",
+  "impact": "Low",
+  "forecast": "2.4%",
+  "previous": "2.6%",
+  "event": "case_shiller"
+ },
+ "2026-12-30|Chicago PMI": {
+  "when": "2026-12-30T09:45:00-05:00",
+  "title": "Chicago PMI",
+  "impact": "Low",
+  "forecast": "56.2",
+  "previous": "57.4",
+  "event": "chicago_pmi"
+ },
+ "2026-12-30|Crude Oil Inventories": {
+  "when": "2026-12-30T10:30:00-05:00",
+  "title": "Crude Oil Inventories",
+  "impact": "Low",
+  "forecast": "0.5M",
+  "previous": "0.8M",
+  "event": "eia_crude"
+ },
+ "2026-12-30|FOMC Meeting Minutes": {
+  "when": "2026-12-30T14:00:00-05:00",
+  "title": "FOMC Meeting Minutes",
+  "impact": "High",
+  "forecast": "",
+  "previous": "",
+  "event": "fomc_minutes"
+ },
+ "2026-12-31|Natural Gas Storage": {
+  "when": "2026-12-31T10:30:00-05:00",
+  "title": "Natural Gas Storage",
+  "impact": "Low",
+  "forecast": "-92B",
+  "previous": "-101B",
+  "event": "eia_gas"
+ },
+ "2026-12-31|Unemployment Claims": {
+  "when": "2026-12-31T08:30:00-05:00",
+  "title": "Unemployment Claims",
+  "impact": "Low",
+  "forecast": "188K",
+  "previous": "181K",
+  "event": "jobless_claims"
+ }
+}
